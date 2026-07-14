@@ -1,0 +1,4 @@
+:HL["/_next/static/css/f4e03770ba6fcff9.css","style"]
+:HL["/assets/life-expectancy-query.png","image"]
+:HL["/assets/life-expectancy-results.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"projects","param":null,"prefetchHints":0,"slots":{"children":{"name":"world-life-expectancy","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"UJKSJoUSrtT1z1b01HlQy"}
